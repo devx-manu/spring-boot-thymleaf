@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+</head>
+<body>
+<table border="">
+
+<tr>
+<th>Id</th>
+<th>Product name</th>
+<th>Location</th>
+</tr>
+
+<tr th:each="p:${data}">
+<td th:text="${p.id}"></td>
+<td th:text="${p.name}"></td>
+<td th:text="${p.location}"></td>
+</tr>
+</table>
+</body>
+</html>
